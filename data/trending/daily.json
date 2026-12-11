@@ -1,0 +1,18 @@
+{
+ "generated_at": "2026-12-11T15:57:58+00:00",
+ "period": "daily",
+ "source": "github.com/trending (github-actions)",
+ "count": 1,
+ "repos": [
+  {
+   "rank": 1,
+   "repo": "bruhautomation/ESP-MQTT-JSON-Digital-LEDs",
+   "description": "(OBSOLETE) ESP8266 MQTT JSON Digital LEDs for Home Assistant",
+   "language": "Arduino",
+   "stars": 510,
+   "period_stars": 0,
+   "period": "daily",
+   "url": "https://github.com/bruhautomation/ESP-MQTT-JSON-Digital-LEDs"
+  }
+ ]
+}
